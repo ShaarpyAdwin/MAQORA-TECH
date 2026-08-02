@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MAQORA TECH — Verified Tech Deals: Hosting, Domains, VPNs, AI Tools &amp; Software</title>
+<meta name="description" content="MAQORA TECH curates and reviews the web's best hosting, domain, VPN, AI tool, software, cloud, and cybersecurity deals — so you don't have to gamble on the wrong provider.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="MAQORA TECH — Verified Tech Deals & Recommendations">
+<meta property="og:description" content="Hand-tested hosting, domains, VPNs, AI tools & software. One trusted shortlist, updated weekly.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "MAQORA TECH",
+  "description": "Independent technology recommendation platform for hosting, domains, VPNs, AI tools, software and cybersecurity solutions.",
+  "url": "https://www.maqoratech.com"
+}
+</script>
+<style>
+  :root{
+    --navy-950:#0a0f1c;
+    --navy-900:#0d1526;
+    --navy-800:#121d33;
+    --navy-700:#1a2740;
+    --teal:#17c3b2;
+    --teal-bright:#3fe0cd;
+    --amber:#f2a93b;
+    --amber-hover:#ffbe5c;
+    --ink:#0f172a;
+    --muted:#5b6472;
+    --paper:#f7f8fb;
+    --paper-2:#eef1f6;
+    --line:#e3e7ee;
+    --line-dark:#223252;
+    --radius:14px;
+    --font-display:'Sora',sans-serif;
+    --font-body:'Inter',sans-serif;
+    --font-mono:'JetBrains Mono',monospace;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:var(--font-body);
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  img,svg{display:block;max-width:100%;}
+  a{color:inherit;text-decoration:none;}
+  ul{margin:0;padding:0;list-style:none;}
+  h1,h2,h3,h4{font-family:var(--font-display);margin:0;line-height:1.15;}
+  p{margin:0;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px;}
+  section{position:relative;}
+  .eyebrow{
+    font-family:var(--font-mono);
+    font-size:12.5px;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    color:var(--teal);
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    margin-bottom:14px;
+  }
+  .eyebrow::before{content:">";color:var(--amber);font-weight:700;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:15px 28px;border-radius:10px;font-weight:700;font-size:15.5px;
+    cursor:pointer;border:none;transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+    font-family:var(--font-body);
+  }
+  .btn-primary{background:var(--amber);color:#1c1200;box-shadow:0 8px 24px -8px rgba(242,169,59,.6);}
+  .btn-primary:hover{background:var(--amber-hover);transform:translateY(-2px);}
+  .btn-outline{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.28);}
+  .btn-outline:hover{border-color:var(--teal-bright);color:var(--teal-bright);}
+  .btn-dark{background:var(--navy-900);color:#fff;}
+  .btn-dark:hover{background:var(--navy-800);transform:translateY(-2px);}
+  .btn-block{width:100%;}
+  .pill{
+    font-family:var(--font-mono);font-size:11.5px;letter-spacing:.03em;
+    padding:4px 10px;border-radius:100px;font-weight:500;
+  }
+
+  /* ===== NAV ===== */
+  header{
+    position:sticky;top:0;z-index:100;
+    background:rgba(10,15,28,.88);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(255,255,255,.08);
+  }
+  nav{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;max-width:1180px;margin:0 auto;}
+  .logo{display:flex;align-items:center;gap:10px;font-family:var(--font-display);font-weight:800;font-size:19px;color:#fff;letter-spacing:-.01em;}
+  .logo-mark{
+    width:34px;height:34px;border-radius:9px;
+    background:linear-gradient(145deg,var(--teal),#0e8f83);
+    display:flex;align-items:center;justify-content:center;
+    font-family:var(--font-mono);font-weight:700;color:#04231f;font-size:15px;
+    box-shadow:0 0 0 1px rgba(255,255,255,.08), 0 6px 16px -4px rgba(23,195,178,.5);
+  }
+  .logo span{color:var(--amber);}
+  .nav-links{display:flex;gap:30px;align-items:center;}
+  .nav-links a{font-size:14.5px;color:rgba(255,255,255,.72);font-weight:500;transition:color .15s;}
+  .nav-links a:hover{color:#fff;}
+  .nav-cta{display:flex;align-items:center;gap:16px;}
+  .nav-toggle{display:none;background:none;border:none;cursor:pointer;padding:6px;}
+  .nav-toggle span{display:block;width:22px;height:2px;background:#fff;margin:5px 0;border-radius:2px;}
+
+  /* ===== HERO ===== */
+  .hero{
+    background:radial-gradient(1100px 520px at 82% -10%, rgba(23,195,178,.20), transparent 60%),
+               radial-gradient(700px 400px at 5% 100%, rgba(242,169,59,.10), transparent 60%),
+               var(--navy-950);
+    color:#fff;
+    padding:76px 0 90px;
+    overflow:hidden;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;}
+  .hero h1{font-size:clamp(32px,4.4vw,54px);font-weight:800;letter-spacing:-.02em;color:#fff;}
+  .hero h1 .accent{color:var(--teal-bright);}
+  .hero-sub{margin-top:20px;font-size:17.5px;color:rgba(255,255,255,.68);max-width:520px;}
+  .hero-cta-row{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap;}
+  .trust-row{display:flex;gap:26px;margin-top:38px;flex-wrap:wrap;}
+  .trust-item{display:flex;align-items:center;gap:9px;font-size:13.5px;color:rgba(255,255,255,.6);}
+  .trust-item svg{width:17px;height:17px;flex-shrink:0;color:var(--teal-bright);}
+
+  /* Terminal mock card */
+  .term-card{
+    background:var(--navy-900);
+    border:1px solid var(--line-dark);
+    border-radius:16px;
+    box-shadow:0 30px 70px -20px rgba(0,0,0,.6), 0 0 0 1px rgba(255,255,255,.03);
+    overflow:hidden;
+    transform:rotate(1.2deg);
+  }
+  .term-bar{display:flex;align-items:center;gap:8px;padding:12px 16px;background:var(--navy-800);border-bottom:1px solid var(--line-dark);}
+  .term-dot{width:9px;height:9px;border-radius:50%;}
+  .term-body{padding:22px;font-family:var(--font-mono);font-size:13px;color:#b7c4dc;}
+  .term-line{margin-bottom:12px;display:flex;justify-content:space-between;gap:10px;}
+  .term-line .k{color:#7c8aa5;}
+  .term-line .v-good{color:var(--teal-bright);}
+  .term-line .v-amber{color:var(--amber);}
+  .term-divider{height:1px;background:var(--line-dark);margin:16px 0;}
+  .term-score{display:flex;align-items:center;justify-content:space-between;margin-top:6px;}
+  .score-bar-bg{flex:1;height:6px;background:var(--navy-700);border-radius:4px;margin:0 12px;overflow:hidden;}
+  .score-bar-fill{height:100%;background:linear-gradient(90deg,var(--teal),var(--teal-bright));border-radius:4px;}
+
+  /* ===== SECTION HEADS ===== */
+  .section-head{max-width:640px;margin-bottom:48px;}
+  .section-head.center{margin-left:auto;margin-right:auto;text-align:center;}
+  .section-head h2{font-size:clamp(26px,3.2vw,38px);letter-spacing:-.015em;}
+  .section-head p{margin-top:14px;color:var(--muted);font-size:16px;}
+  .light-section{padding:88px 0;}
+  .dark-section{padding:88px 0;background:var(--navy-950);color:#fff;}
+  .dark-section .section-head p{color:rgba(255,255,255,.6);}
+
+  /* ===== CATEGORIES ===== */
+  .cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+  .cat-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px 22px;transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+  }
+  .cat-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -18px rgba(15,23,42,.18);border-color:var(--teal);}
+  .cat-icon{
+    width:46px;height:46px;border-radius:10px;background:var(--paper-2);
+    display:flex;align-items:center;justify-content:center;margin-bottom:16px;color:var(--navy-900);
+  }
+  .cat-icon svg{width:23px;height:23px;}
+  .cat-card h3{font-size:16.5px;font-weight:700;margin-bottom:6px;}
+  .cat-card p{font-size:13.5px;color:var(--muted);}
+  .cat-tag{
+    display:inline-block;margin-top:14px;font-family:var(--font-mono);font-size:11px;
+    color:var(--teal);background:rgba(23,195,178,.09);padding:3px 9px;border-radius:6px;
+  }
+
+  /* ===== WHY CHOOSE ===== */
+  .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+  .why-item{background:#fff;padding:32px 26px;}
+  .why-num{font-family:var(--font-mono);font-size:12px;color:var(--amber);letter-spacing:.05em;margin-bottom:14px;}
+  .why-item h3{font-size:16.5px;margin-bottom:8px;}
+  .why-item p{font-size:13.5px;color:var(--muted);}
+  .why-icon{width:38px;height:38px;color:var(--teal);margin-bottom:16px;}
+
+  /* ===== DEALS ===== */
+  .deal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  .deal-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:0;overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .deal-card:hover{transform:translateY(-5px);box-shadow:0 22px 46px -20px rgba(15,23,42,.2);}
+  .deal-top{padding:24px 24px 0;display:flex;justify-content:space-between;align-items:flex-start;}
+  .deal-badge{background:rgba(23,195,178,.12);color:#0d8f81;font-family:var(--font-mono);font-size:11px;padding:5px 10px;border-radius:6px;font-weight:600;}
+  .deal-badge.hot{background:rgba(242,169,59,.15);color:#a06611;}
+  .deal-logo{
+    width:44px;height:44px;border-radius:10px;background:var(--navy-950);
+    display:flex;align-items:center;justify-content:center;color:var(--teal-bright);
+    font-family:var(--font-mono);font-weight:700;font-size:14px;
+  }
+  .deal-body{padding:18px 24px 24px;flex:1;display:flex;flex-direction:column;}
+  .deal-body h3{font-size:18px;margin-bottom:6px;}
+  .deal-body .cat{font-size:12.5px;color:var(--muted);margin-bottom:14px;}
+  .deal-price-row{display:flex;align-items:baseline;gap:8px;margin:8px 0 16px;}
+  .price-now{font-family:var(--font-display);font-size:26px;font-weight:800;}
+  .price-was{font-size:14px;color:var(--muted);text-decoration:line-through;}
+  .deal-list{margin-bottom:20px;}
+  .deal-list li{font-size:13px;color:var(--muted);display:flex;gap:8px;margin-bottom:7px;}
+  .deal-list li svg{width:14px;height:14px;color:var(--teal);flex-shrink:0;margin-top:2px;}
+  .aff-tag{font-family:var(--font-mono);font-size:10.5px;color:#9aa5b6;margin-top:auto;padding-top:12px;border-top:1px dashed var(--line);}
+
+  /* ===== TESTIMONIALS ===== */
+  .test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  .test-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;}
+  .stars{display:flex;gap:3px;margin-bottom:16px;color:var(--amber);}
+  .stars svg{width:16px;height:16px;}
+  .test-card p.quote{font-size:14.5px;color:var(--ink);margin-bottom:20px;}
+  .test-person{display:flex;align-items:center;gap:12px;}
+  .avatar{width:38px;height:38px;border-radius:50%;background:var(--navy-900);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:700;font-size:14px;}
+  .test-person .name{font-size:13.5px;font-weight:600;}
+  .test-person .role{font-size:12px;color:var(--muted);}
+
+  /* ===== FAQ ===== */
+  .faq-list{max-width:800px;margin:0 auto;}
+  .faq-item{border-bottom:1px solid var(--line);}
+  .faq-q{
+    width:100%;background:none;border:none;text-align:left;padding:22px 4px;
+    display:flex;justify-content:space-between;align-items:center;cursor:pointer;
+    font-family:var(--font-display);font-weight:700;font-size:16px;color:var(--ink);
+  }
+  .faq-q .plus{font-size:20px;color:var(--teal);transition:transform .2s ease;flex-shrink:0;margin-left:16px;}
+  .faq-item.open .faq-q .plus{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .25s ease;}
+  .faq-a-inner{padding:0 4px 22px;font-size:14.5px;color:var(--muted);max-width:680px;}
+  .faq-item.open .faq-a{max-height:300px;}
+
+  /* ===== DISCLOSURE ===== */
+  .disclosure-box{
+    background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+    padding:30px 32px;display:flex;gap:20px;align-items:flex-start;
+  }
+  .disclosure-box svg{width:26px;height:26px;color:var(--amber);flex-shrink:0;margin-top:2px;}
+  .disclosure-box h3{font-size:16.5px;margin-bottom:10px;}
+  .disclosure-box p{font-size:14px;color:var(--muted);margin-bottom:10px;}
+  .disclosure-box p:last-child{margin-bottom:0;}
+
+  /* ===== CONTACT ===== */
+  .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:flex-start;}
+  .contact-info-item{display:flex;gap:14px;margin-bottom:24px;}
+  .contact-info-item .ic{width:38px;height:38px;border-radius:9px;background:rgba(255,255,255,.06);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--teal-bright);}
+  .contact-info-item .ic svg{width:18px;height:18px;}
+  .contact-info-item h4{font-size:14.5px;margin-bottom:3px;color:#fff;}
+  .contact-info-item p{font-size:13.5px;color:rgba(255,255,255,.6);}
+  .form-card{background:#fff;border-radius:16px;padding:32px;color:var(--ink);}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px;}
+  .form-field label{display:block;font-size:12.5px;font-weight:600;margin-bottom:7px;color:var(--ink);}
+  .form-field input,.form-field select,.form-field textarea{
+    width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:9px;font-family:var(--font-body);
+    font-size:14px;background:var(--paper);color:var(--ink);
+  }
+  .form-field input:focus,.form-field select:focus,.form-field textarea:focus{outline:2px solid var(--teal);outline-offset:1px;border-color:var(--teal);}
+  .form-field{margin-bottom:14px;}
+  .form-field textarea{resize:vertical;min-height:100px;}
+
+  /* ===== FOOTER ===== */
+  footer{background:#070b14;color:rgba(255,255,255,.55);padding:64px 0 28px;}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;margin-bottom:48px;}
+  .footer-brand p{font-size:13.5px;margin-top:14px;max-width:280px;color:rgba(255,255,255,.45);}
+  .footer-col h4{color:#fff;font-size:13.5px;margin-bottom:16px;letter-spacing:.02em;}
+  .footer-col ul li{margin-bottom:11px;}
+  .footer-col a{font-size:13.5px;color:rgba(255,255,255,.55);transition:color .15s;}
+  .footer-col a:hover{color:var(--teal-bright);}
+  .footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:12.5px;color:rgba(255,255,255,.4);}
+  .social-row{display:flex;gap:12px;margin-top:18px;}
+  .social-row a{width:34px;height:34px;border-radius:9px;background:rgba(255,255,255,.06);display:flex;align-items:center;justify-content:center;}
+  .social-row a svg{width:16px;height:16px;}
+  .footer-disclaimer{font-size:12px;color:rgba(255,255,255,.35);max-width:900px;margin-top:16px;line-height:1.6;}
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width:920px){
+    .nav-links{display:none;}
+    .nav-toggle{display:block;}
+    .hero-grid{grid-template-columns:1fr;}
+    .term-card{transform:none;max-width:440px;}
+    .cat-grid{grid-template-columns:repeat(2,1fr);}
+    .why-grid{grid-template-columns:repeat(2,1fr);}
+    .deal-grid{grid-template-columns:1fr;}
+    .test-grid{grid-template-columns:1fr;}
+    .contact-grid{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr 1fr;gap:32px;}
+    .form-row{grid-template-columns:1fr;}
+  }
+  @media (max-width:520px){
+    .cat-grid{grid-template-columns:1fr;}
+    .why-grid{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr;}
+    .hero-cta-row{flex-direction:column;align-items:stretch;}
+    .hero-cta-row .btn{width:100%;}
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *{transition:none !important;animation:none !important;}
+  }
+  :focus-visible{outline:2px solid var(--teal);outline-offset:2px;}
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header>
+  <nav>
+    <a href="#top" class="logo"><span class="logo-mark">M</span>MAQORA<span>TECH</span></a>
+    <div class="nav-links">
+      <a href="#categories">Categories</a>
+      <a href="#deals">Deals</a>
+      <a href="#why">Why Us</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-cta">
+      <a href="#deals" class="btn btn-primary" style="padding:10px 20px;font-size:14px;">See Best Deals</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">verified_deal_index.log</div>
+      <h1>Stop guessing which tech to trust. <span class="accent">We already tested it.</span></h1>
+      <p class="hero-sub">MAQORA TECH hand-checks hosting, domains, VPNs, AI tools, software and cybersecurity apps — then hands you the ones actually worth your money, with the discount already applied.</p>
+      <div class="hero-cta-row">
+        <a href="#deals" class="btn btn-primary">Browse Verified Deals →</a>
+        <a href="#categories" class="btn btn-outline">Explore Categories</a>
+      </div>
+      <div class="trust-row">
+        <div class="trust-item"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>120+ tools reviewed</div>
+        <div class="trust-item"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>Updated weekly</div>
+        <div class="trust-item"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>Independent &amp; unsponsored picks</div>
+      </div>
+    </div>
+    <div>
+      <div class="term-card">
+        <div class="term-bar">
+          <div class="term-dot" style="background:#ff5f57;"></div>
+          <div class="term-dot" style="background:#febc2e;"></div>
+          <div class="term-dot" style="background:#28c840;"></div>
+          <span style="margin-left:8px;font-family:var(--font-mono);font-size:12px;color:#7c8aa5;">maqora_scan.sh</span>
+        </div>
+        <div class="term-body">
+          <div class="term-line"><span class="k">$ scanning category</span><span class="v-good">web_hosting</span></div>
+          <div class="term-line"><span class="k">uptime_sla</span><span class="v-good">99.98%</span></div>
+          <div class="term-line"><span class="k">renewal_trap_detected</span><span class="v-amber">false</span></div>
+          <div class="term-line"><span class="k">support_response</span><span class="v-good">&lt; 4 min</span></div>
+          <div class="term-divider"></div>
+          <div class="term-line"><span class="k">trust score</span><span class="v-good">9.4 / 10</span></div>
+          <div class="term-score">
+            <span style="font-size:11px;color:#7c8aa5;">0</span>
+            <div class="score-bar-bg"><div class="score-bar-fill" style="width:94%;"></div></div>
+            <span style="font-size:11px;color:#7c8aa5;">10</span>
+          </div>
+          <div class="term-divider"></div>
+          <div class="term-line"><span class="k">$ status</span><span class="v-good">✓ approved for listing</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURED CATEGORIES ============ -->
+<section class="light-section" id="categories">
+  <div class="wrap">
+    <div class="section-head center">
+      <div class="eyebrow" style="justify-content:center;">categories.index</div>
+      <h2>Every category, one shortlist</h2>
+      <p>No 47-tab comparisons. Each category below is narrowed to the providers that passed our checks on pricing, reliability and support.</p>
+    </div>
+    <div class="cat-grid">
+
+      <div class="cat-card">
+        <div class="cat-icon"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 6.375c0 2.278-3.694 4.125-8.25 4.125S3.75 8.653 3.75 6.375m16.5 0c0-2.278-3.694-4.125-8.25-4.125S3.75 4.097 3.75 6.375m16.5 0v11.25c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125V6.375m16.5 3.75c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125"/></svg></div>
+        <h3>Web Hosting</h3>
+        <p>Shared, VPS &amp; managed WordPress hosting stress-tested for speed and uptime.</p>
+        <span class="cat-tag">14 providers checked</span>
+      </div>
+
+      <div class="cat-card">
+        <div class="cat-icon"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m-15.432 0A8.959 8.959 0 013 12c0-.778.099-1.533.284-2.253m15.432 0H3.284"/></svg></div>
+        <h3>Domain Registration</h3>
+        <p>Registrars compared on renewal pricing — not just the first-year teaser rate.</p>
+        <span class="cat-tag">Renewal-trap free</span>
+      </div>
+
+      <div class="cat-card">
+        <div class="cat-icon"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z"/><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4"/></svg></div>
+        <h3>VPN Services</h3>
+        <p>No-log policies verified where possible, plus real speed-loss benchmarks.</p>
+        <span class="cat-tag">Speed-tested</span>
+      </div>
+
+      <div class="cat-card">
+        <div class="cat-icon"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456z"/></svg></div>
+        <h3>AI Tools</h3>
+        <p>Writing, image, coding and automation assistants ranked by real output quality.</p>
+        <span class="cat-tag">Hands-on tested</span>
+      </div>
+
+      <div class="cat-card">
+        <div class="cat-icon"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg></div>
+        <h3>Software</h3>
+        <p>Business, design and dev software licensed at the lowest verified rate we found.</p>
+        <span class="cat-tag">Best-price checked</span>
+      </div>
+
+      <div class="cat-card">
+        <div class="cat-icon"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15a4.5 4.5 0 004.5 4.5H18a3.75 3.75 0 001.332-7.257 3 3 0 00-3.758-3.848 5.25 5.25 0 00-10.233 2.33A4.502 4.502 0 002.25 15z"/></svg></div>
+        <h3>Cloud Services</h3>
+        <p>Storage, compute and backup platforms compared on real per-GB pricing.</p>
+        <span class="cat-tag">Cost-per-GB verified</span>
+      </div>
+
+      <div class="cat-card">
+        <div class="cat-icon"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 01-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0115 18.257V17.25m6-12V15a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 15V5.25m18 0A2.25 2.25 0 0018.75 3H5.25A2.25 2.25 0 003 5.25m18 0V12a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 12V5.25"/></svg></div>
+        <h3>Productivity Tools</h3>
+        <p>Project management, notes and team apps that survive a real work week.</p>
+        <span class="cat-tag">Team-tested</span>
+      </div>
+
+      <div class="cat-card">
+        <div class="cat-icon"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg></div>
+        <h3>Cybersecurity</h3>
+        <p>Antivirus, password managers and firewalls rated on independent lab results.</p>
+        <span class="cat-tag">Lab-result backed</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE ============ -->
+<section class="light-section" id="why" style="background:var(--paper-2);padding-top:88px;">
+  <div class="wrap">
+    <div class="section-head center">
+      <div class="eyebrow" style="justify-content:center;">why_maqora.md</div>
+      <h2>Why people trust MAQORA TECH</h2>
+      <p>We don't list every product that pays a commission. We list the ones we'd actually put on our own invoice.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-item">
+        <svg class="why-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        <div class="why-num">01</div>
+        <h3>Hand-tested, not scraped</h3>
+        <p>Every listing is set up and used by our team before it's published — no auto-generated affiliate spam.</p>
+      </div>
+      <div class="why-item">
+        <svg class="why-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3"/></svg>
+        <div class="why-num">02</div>
+        <h3>Transparent pricing</h3>
+        <p>We show renewal prices, not just intro rates, so there's no surprise on your second invoice.</p>
+      </div>
+      <div class="why-item">
+        <svg class="why-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
+        <div class="why-num">03</div>
+        <h3>Security-first vetting</h3>
+        <p>Every provider is screened for data-handling practices before it earns a place on the shortlist.</p>
+      </div>
+      <div class="why-item">
+        <svg class="why-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 6.75h12M8.25 12h12m-12 5.25h12M3.75 6.75h.007v.008H3.75V6.75zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zM3.75 12h.007v.008H3.75V12zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm-.375 5.25h.007v.008H3.75v-.008zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z"/></svg>
+        <div class="why-num">04</div>
+        <h3>Updated weekly</h3>
+        <p>Prices and deals change constantly — our list is refreshed every week, not left to rot.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURED DEALS ============ -->
+<section class="light-section" id="deals">
+  <div class="wrap">
+    <div class="section-head center">
+      <div class="eyebrow" style="justify-content:center;">featured_deals.json</div>
+      <h2>This week's recommended picks</h2>
+      <p>A snapshot of the current shortlist. Full pricing and terms are confirmed on the provider's site before you buy.</p>
+    </div>
+    <div class="deal-grid">
+
+      <div class="deal-card">
+        <div class="deal-top">
+          <div class="deal-logo">SG</div>
+          <span class="deal-badge">Editor's Pick</span>
+        </div>
+        <div class="deal-body">
+          <h3>SwiftGrid Hosting</h3>
+          <p class="cat">Web Hosting · Managed WordPress</p>
+          <div class="deal-price-row"><span class="price-now">$2.95</span><span class="price-was">$8.99</span><span style="font-size:12.5px;color:var(--muted);">/mo</span></div>
+          <ul class="deal-list">
+            <li><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>Free SSL &amp; daily backups</li>
+            <li><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>99.9% uptime SLA</li>
+            <li><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>Free domain, year one</li>
+          </ul>
+          <a href="#" class="btn btn-primary btn-block">Get This Deal →</a>
+          <div class="aff-tag">contains an affiliate link</div>
+        </div>
+      </div>
+
+      <div class="deal-card">
+        <div class="deal-top">
+          <div class="deal-logo">NX</div>
+          <span class="deal-badge hot">Hot Deal</span>
+        </div>
+        <div class="deal-body">
+          <h3>NimbusVPN</h3>
+          <p class="cat">VPN · Privacy &amp; Streaming</p>
+          <div class="deal-price-row"><span class="price-now">$3.49</span><span class="price-was">$11.99</span><span style="font-size:12.5px;color:var(--muted);">/mo</span></div>
+          <ul class="deal-list">
+            <li><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>Strict no-logs policy</li>
+            <li><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>Under 8% speed loss</li>
+            <li><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>30-day money-back</li>
+          </ul>
+          <a href="#" class="btn btn-primary btn-block">Get This Deal →</a>
+          <div class="aff-tag">contains an affiliate link</div>
+        </div>
+      </div>
+
+      <div class="deal-card">
+        <div class="deal-top">
+          <div class="deal-logo">AF</div>
+          <span class="deal-badge">Editor's Pick</span>
+        </div>
+        <div class="deal-body">
+          <h3>Aforge AI Suite</h3>
+          <p class="cat">AI Tools · Writing &amp; Automation</p>
+          <div class="deal-price-row"><span class="price-now">$12</span><span class="price-was">$29</span><span style="font-size:12.5px;color:var(--muted);">/mo</span></div>
+          <ul class="deal-list">
+            <li><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>Unlimited generations</li>
+            <li><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>Team workspace included</li>
+            <li><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>API access on all plans</li>
+          </ul>
+          <a href="#" class="btn btn-primary btn-block">Get This Deal →</a>
+          <div class="aff-tag">contains an affiliate link</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="light-section" id="testimonials" style="background:var(--paper-2);">
+  <div class="wrap">
+    <div class="section-head center">
+      <div class="eyebrow" style="justify-content:center;">user_feedback.log</div>
+      <h2>What readers say</h2>
+      <p>Illustrative feedback from people who used our shortlist to pick a provider.</p>
+    </div>
+    <div class="test-grid">
+      <div class="test-card">
+        <div class="stars">
+          <svg fill="currentColor" viewBox="0 0 20 20"><path d="M10 1l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9L4.7 17.5l1.1-6L1.4 7.3l6-.8L10 1z"/></svg>
+          <svg fill="currentColor" viewBox="0 0 20 20"><path d="M10 1l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9L4.7 17.5l1.1-6L1.4 7.3l6-.8L10 1z"/></svg>
+          <svg fill="currentColor" viewBox="0 0 20 20"><path d="M10 1l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9L4.7 17.5l1.1-6L1.4 7.3l6-.8L10 1z"/></svg>
+          <svg fill="currentColor" viewBox="0 0 20 20"><path d="M10 1l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9L4.7 17.5l1.1-6L1.4 7.3l6-.8L10 1z"/></svg>
+          <svg fill="currentColor" viewBox="0 0 20 20"><path d="M10 1l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9L4.7 17.5l1.1-6L1.4 7.3l6-.8L10 1z"/></svg>
+        </div>
+        <p class="quote">"I switched hosts based on the comparison here and my site's load time actually dropped. Saved me from another year on a slow plan."</p>
+        <div class="test-person">
+          <div class="avatar">R</div>
+          <div><div class="name">Ridwan A.</div><div class="role">Small business owner</div></div>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="stars">
+          <svg fill="currentColor" viewBox="0 0 20 20"><path d="M10 1l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9L4.7 17.5l1.1-6L1.4 7.3l6-.8L10 1z"/></svg>
+          <svg fill="currentColor" viewBox="0 0 20 20"><path d="M10 1l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9L4.7 17.5l1.1-6L1.4 7.3l6-.8L10 1z"/></svg>
+          <svg fill="currentColor" viewBox="0 0 20 20"><path d="M10 1l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9L4.7 17.5l1.1-6L1.4 7.3l6-.8L10 1z"/></svg>
+          <svg fill="currentColor" viewBox="0 0 20 20"><path d="M10 1l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9L4.7 17.5l1.1-6L1.4 7.3l6-.8L10 1z"/></svg>
+          <svg fill="currentColor" viewBox="0 0 20 20"><path d="M10 1l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9L4.7 17.5l1.1-6L1.4 7.3l6-.8L10 1z"/></svg>
+        </div>
+        <p class="quote">"The renewal-price warning on the domain section alone saved me from a nasty surprise next year. Straightforward, no fluff."</p>
+        <div class="test-person">
+          <div class="avatar">S</div>
+          <div><div class="name">Sarah K.</div><div class="role">Freelance designer</div></div>
+        </div>
+      </div>
+      <div class="test-card">
+        <div class="stars">
+          <svg fill="currentColor" viewBox="0 0 20 20"><path d="M10 1l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9L4.7 17.5l1.1-6L1.4 7.3l6-.8L10 1z"/></svg>
+          <svg fill="currentColor" viewBox="0 0 20 20"><path d="M10 1l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9L4.7 17.5l1.1-6L1.4 7.3l6-.8L10 1z"/></svg>
+          <svg fill="currentColor" viewBox="0 0 20 20"><path d="M10 1l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9L4.7 17.5l1.1-6L1.4 7.3l6-.8L10 1z"/></svg>
+          <svg fill="currentColor" viewBox="0 0 20 20"><path d="M10 1l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9L4.7 17.5l1.1-6L1.4 7.3l6-.8L10 1z"/></svg>
+          <svg fill="currentColor" viewBox="0 0 20 20"><path d="M10 1l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9L4.7 17.5l1.1-6L1.4 7.3l6-.8L10 1z"/></svg>
+        </div>
+        <p class="quote">"Picked our VPN from this list for the whole team. Support was actually fast when we had a setup question, exactly as described."</p>
+        <div class="test-person">
+          <div class="avatar">D</div>
+          <div><div class="name">Daniyal M.</div><div class="role">Remote team lead</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="light-section" id="faq">
+  <div class="wrap">
+    <div class="section-head center">
+      <div class="eyebrow" style="justify-content:center;">faq.md</div>
+      <h2>Frequently asked questions</h2>
+    </div>
+    <div class="faq-list">
+
+      <div class="faq-item open">
+        <button class="faq-q"><span>Is MAQORA TECH free to use?</span><span class="plus">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Yes. Browsing reviews and comparisons is completely free. We earn a commission when you buy through some of our links, at no extra cost to you — see our Affiliate Disclosure below.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q"><span>How do you choose which products to list?</span><span class="plus">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Every listed provider goes through a manual review of pricing, uptime or performance history, support responsiveness, and refund policy before it's added. Providers that fail these checks aren't listed, regardless of commission offered.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q"><span>Do the prices ever change after I click through?</span><span class="plus">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Providers can update pricing at any time. We refresh listings weekly, but always confirm the final price on the provider's own checkout page before completing a purchase.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q"><span>Will using your links cost me more?</span><span class="plus">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">No. Affiliate commissions are paid by the provider out of their own marketing budget — the price you pay stays the same whether you use our link or go direct.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q"><span>Can I suggest a product for review?</span><span class="plus">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Yes — use the contact form below with the product name and category, and our team will consider it for an upcoming review cycle.</div></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ AFFILIATE DISCLOSURE ============ -->
+<section class="light-section" style="background:var(--paper-2);padding-top:0;padding-bottom:88px;">
+  <div class="wrap">
+    <div class="disclosure-box">
+      <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z"/></svg>
+      <div>
+        <h3>Affiliate Disclosure</h3>
+        <p>MAQORA TECH participates in affiliate programs with hosting providers, domain registrars, VPN services, AI tool vendors, software publishers, and other technology companies. This means we may earn a commission when you click a link on this site and make a purchase — at no additional cost to you.</p>
+        <p>Our recommendations are based on independent research and hands-on testing. Affiliate relationships never determine whether a product is listed as a "recommended pick" — only whether we're compensated if you choose to buy it. Always review a provider's own terms, pricing, and refund policy before purchasing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="dark-section" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <div class="eyebrow">contact.init</div>
+      <h2 style="font-size:clamp(24px,3vw,34px);color:#fff;">Have a question before you buy?</h2>
+      <p style="margin-top:14px;color:rgba(255,255,255,.6);font-size:15.5px;max-width:420px;">Send us a message and we'll point you to the right category — or tell you honestly if something on our list isn't the right fit for you.</p>
+
+      <div style="margin-top:36px;">
+        <div class="contact-info-item">
+          <div class="ic"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg></div>
+          <div><h4>Email</h4><p>support@maqoratech.com</p></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="ic"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12.76c0 1.6 1.123 2.994 2.707 3.227 1.087.16 2.185.283 3.293.369V21l4.184-4.183a1.14 1.14 0 01.778-.332 48.294 48.294 0 005.83-.498c1.585-.233 2.708-1.626 2.708-3.227V6.741c0-1.6-1.123-2.994-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.747 2.25 5.141 2.25 6.741v6.018z"/></svg></div>
+          <div><h4>Live chat</h4><p>Mon–Fri, 9am–6pm</p></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="ic"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg></div>
+          <div><h4>Based in</h4><p>Remote-first, global coverage</p></div>
+        </div>
+      </div>
+      <div class="social-row">
+        <a href="#" aria-label="Facebook"><svg fill="currentColor" viewBox="0 0 24 24" style="color:#fff;"><path d="M22 12a10 10 0 10-11.6 9.87v-6.99H7.9V12h2.5V9.8c0-2.47 1.47-3.84 3.72-3.84 1.08 0 2.2.19 2.2.19v2.42h-1.24c-1.22 0-1.6.76-1.6 1.54V12h2.72l-.44 2.88h-2.28v6.99A10 10 0 0022 12z"/></svg></a>
+        <a href="#" aria-label="Twitter/X"><svg fill="currentColor" viewBox="0 0 24 24" style="color:#fff;"><path d="M18.9 2H22l-7.19 8.21L23 22h-6.56l-5.14-6.72L5.4 22H2.28l7.7-8.79L1.6 2h6.72l4.65 6.15L18.9 2zm-1.15 18h1.72L7.34 3.9H5.5L17.75 20z"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg fill="currentColor" viewBox="0 0 24 24" style="color:#fff;"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <div class="form-row">
+        <div class="form-field"><label for="fname">First name</label><input id="fname" type="text" placeholder="Jamie" required></div>
+        <div class="form-field"><label for="lname">Last name</label><input id="lname" type="text" placeholder="Rivera" required></div>
+      </div>
+      <div class="form-field"><label for="email">Email address</label><input id="email" type="email" placeholder="you@example.com" required></div>
+      <div class="form-field">
+        <label for="topic">What do you need help with?</label>
+        <select id="topic">
+          <option>Choosing a hosting provider</option>
+          <option>Domain registration question</option>
+          <option>VPN recommendation</option>
+          <option>AI tools / software</option>
+          <option>General question</option>
+        </select>
+      </div>
+      <div class="form-field"><label for="msg">Message</label><textarea id="msg" placeholder="Tell us a bit about what you're looking for..."></textarea></div>
+      <button type="button" class="btn btn-primary btn-block">Send Message</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="logo"><span class="logo-mark">M</span>MAQORA<span>TECH</span></a>
+        <p>Independent technology recommendations for hosting, domains, VPNs, AI tools, software, cloud and cybersecurity — hand-tested, updated weekly.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="#categories">Web Hosting</a></li>
+          <li><a href="#categories">Domain Registration</a></li>
+          <li><a href="#categories">VPN Services</a></li>
+          <li><a href="#categories">AI Tools</a></li>
+          <li><a href="#categories">Cybersecurity</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#why">Why MAQORA</a></li>
+          <li><a href="#deals">Featured Deals</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Affiliate Disclaimer</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 MAQORA TECH. All rights reserved.</span>
+      <span>Prices &amp; offers verified at time of publishing; confirm final terms with the provider.</span>
+    </div>
+    <p class="footer-disclaimer">Disclaimer: MAQORA TECH is an independent recommendation platform and is not affiliated with, endorsed by, or officially connected to any of the brands referenced on this site unless explicitly stated. Product names, logos, and trademarks are the property of their respective owners. This site contains affiliate links; we may earn a commission on qualifying purchases at no extra cost to you. Information is provided for general guidance only and does not constitute professional advice.</p>
+  </div>
+</footer>
+
+<script>
+  // Mobile nav toggle
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.querySelector('.nav-links');
+  navToggle.addEventListener('click', () => {
+    const isOpen = navLinks.style.display === 'flex';
+    if(isOpen){
+      navLinks.style.display = 'none';
+    } else {
+      navLinks.style.cssText = 'display:flex;position:absolute;top:100%;left:0;right:0;background:#0a0f1c;flex-direction:column;padding:20px 24px;gap:18px;border-bottom:1px solid rgba(255,255,255,.08);';
+    }
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(item => {
+    const q = item.querySelector('.faq-q');
+    q.addEventListener('click', () => {
+      const wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if(!wasOpen) item.classList.add('open');
+    });
+  });
+</script>
+
+</body>
+</html>
